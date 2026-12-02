@@ -8,10 +8,10 @@ A classmate calls `${API}books/pg74.txt` and gets an error. To help, you need to
 
 Take a screenshot that shows the integration request and the Lambda function it names, and save it as `results/api-gateway.png`.
 
+Done! 
+
 ## 2. Which Lambda function answers the request?
 
 Name the Lambda function from your screenshot. Why did Chalice create this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07?
 
-**Your answer:**
-
-...
+The Lambda function from my screenshot is book-analyzer-dev. Chalice created this function instead of using the other function from Lab 07, because the new API has to do with http requests, which is different from the Lab 07 function, which is triggered when a new book is uploaded to the S3 bucket. 
